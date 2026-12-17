@@ -1,5 +1,12 @@
 # SciLean: Scientific Computing in Lean
 
+> [!WARNING]
+> **This project is deprecated and no longer developed.** It is superseded by
+> [NumLean](https://github.com/scilean/NumLean) (numerical arrays, the kernel language and rounding error bounds),
+> [NumLeanAD](https://github.com/scilean/NumLeanAD) (automatic differentiation) and the new
+> [SciLean](https://github.com/scilean/SciLean) (numerical algorithms), all at [scilean.github.io](https://scilean.github.io/).
+> This repository stays available for reference only.
+
   Library for scientific computing such as solving differential equations, optimization or machine learning written in [Lean](http://leanprover.github.io/). This library is in an *early stage of development* and at its current stage is just a proof of concept on how Lean can be used for scientific computing.
 
 Lean is an expressive functional programming language that allows to formalize the mathematics behind these computations. This can offer several benefits:
